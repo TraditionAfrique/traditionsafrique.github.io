@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traditions Afrique – Vêtements, Bijoux & Artisanat Africain Authentique</title>
+  <meta name="description" content="Découvrez Traditions Afrique : vêtements africains, bijoux, chaussures, accessoires et décoration authentiques fabriqués par des artisans du continent.">
+  <link rel="canonical" href="https://www.traditionsafrique.com/">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #C9A84C;
+      --dark: #1A1108;
+      --warm: #2E1A0E;
+      --sand: #F5ECD7;
+      --terracotta: #C4622D;
+      --text: #3D2B1F;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Raleway', sans-serif;
+      background-color: var(--sand);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background-color: var(--dark);
+      padding: 48px 32px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 20px,
+        rgba(201,168,76,0.05) 20px,
+        rgba(201,168,76,0.05) 40px
+      );
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: var(--gold);
+      letter-spacing: 0.05em;
+      position: relative;
+    }
+
+    header p {
+      color: rgba(245,236,215,0.7);
+      font-size: 1rem;
+      font-weight: 300;
+      margin-top: 12px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      position: relative;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      background: var(--gold);
+      margin: 20px auto;
+      position: relative;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .intro h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: var(--warm);
+      margin-bottom: 20px;
+    }
+
+    .intro p {
+      font-size: 1.05rem;
+      color: var(--text);
+      max-width: 640px;
+      margin: 0 auto;
+      font-weight: 300;
+    }
+
+    .intro a {
+      color: var(--terracotta);
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 1px solid var(--terracotta);
+      transition: opacity 0.2s;
+    }
+
+    .intro a:hover { opacity: 0.7; }
+
+    .collections {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+      margin-bottom: 60px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 4px;
+      padding: 32px 28px;
+      border-top: 3px solid var(--gold);
+      box-shadow: 0 2px 16px rgba(26,17,8,0.06);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 32px rgba(26,17,8,0.1);
+    }
+
+    .card .icon {
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--warm);
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: #6B5044;
+      font-weight: 300;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .card a {
+      display: inline-block;
+      color: var(--terracotta);
+      font-size: 0.88rem;
+      font-weight: 500;
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--terracotta);
+      padding-bottom: 2px;
+      transition: opacity 0.2s;
+    }
+
+    .card a:hover { opacity: 0.7; }
+
+    .about {
+      background: var(--warm);
+      color: var(--sand);
+      border-radius: 4px;
+      padding: 48px 40px;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+
+    .about p {
+      font-weight: 300;
+      max-width: 580px;
+      margin: 0 auto 24px;
+      font-size: 0.98rem;
+      line-height: 1.8;
+      opacity: 0.9;
+    }
+
+    .about a {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--dark);
+      padding: 12px 32px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: opacity 0.2s;
+    }
+
+    .about a:hover { opacity: 0.85; }
+
+    footer {
+      text-align: center;
+      padding: 32px;
+      background: var(--dark);
+      color: rgba(245,236,215,0.4);
+      font-size: 0.82rem;
+      font-weight: 300;
+      letter-spacing: 0.05em;
+    }
+
+    footer a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Traditions Afrique</h1>
+  <div class="divider"></div>
+  <p>Artisanat authentique du continent africain</p>
+</header>
+
+<main>
+
+  <div class="intro">
+    <h2>La richesse des savoir-faire africains</h2>
+    <p>
+      Depuis des générations, les artisans africains perpétuent des techniques uniques dans la confection de vêtements, bijoux et objets décoratifs. 
+      <a href="https://www.traditionsafrique.com/">Traditions Afrique</a> valorise ce patrimoine en proposant des pièces authentiques, fabriquées dans le respect des traditions.
+    </p>
+  </div>
+
+  <div class="collections">
+
+    <div class="card">
+      <div class="icon">👗</div>
+      <h3>Vêtements africains</h3>
+      <p>Boubous, robes et tenues confectionnés dans des tissus wax, kente et bogolan. Des pièces qui mêlent savoir-faire traditionnel et élégance contemporaine.</p>
+      <a href="https://www.traditionsafrique.com/vetements-africains/">Découvrir →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">💎</div>
+      <h3>Bijoux africains</h3>
+      <p>Colliers, bracelets et parures en perles, métal et bois naturels. Chaque pièce raconte une histoire et porte la signature des artisans qui l'ont créée.</p>
+      <a href="https://www.traditionsafrique.com/bijoux-africains/">Découvrir →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">👟</div>
+      <h3>Chaussures artisanales</h3>
+      <p>Sandales et chaussures fabriquées à la main selon les techniques traditionnelles africaines, alliant confort et authenticité dans chaque paire.</p>
+      <a href="https://www.traditionsafrique.com/chaussures/">Découvrir →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏺</div>
+      <h3>Décoration africaine</h3>
+      <p>Sculptures, masques et textiles muraux pour apporter une touche d'Afrique à votre intérieur. Des objets chargés d'histoire et de symbolisme.</p>
+      <a href="https://www.traditionsafrique.com/deco-africaine/">Découvrir →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎒</div>
+      <h3>Accessoires africains</h3>
+      <p>Sacs, ceintures et accessoires en cuir et matières naturelles, fabriqués selon des techniques transmises de génération en génération.</p>
+      <a href="https://www.traditionsafrique.com/accessoires-africains/">Découvrir →</a>
+    </div>
+
+  </div>
+
+  <div class="about">
+    <h2>Notre engagement</h2>
+    <p>
+      Traditions Afrique sélectionne des créateurs et artisans engagés dans une démarche éthique et durable. 
+      Chaque achat soutient directement les communautés artisanales du continent et contribue à la préservation d'un patrimoine culturel inestimable.
+    </p>
+    <a href="https://www.traditionsafrique.com/">Visiter la boutique</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>© Traditions Afrique – <a href="https://www.traditionsafrique.com/">www.traditionsafrique.com</a></p>
+</footer>
+
+</body>
+</html>
